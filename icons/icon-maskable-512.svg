@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="SyllabusFlow">
+  <rect width="512" height="512" fill="#1d1a17"/>
+  <g transform="translate(72 72) scale(0.72)">
+    <path d="M70 126c50-20 99-18 146 16v208c-47-34-96-36-146-16z" fill="#f3ebdd"/>
+    <path d="M382 126c-50-20-99-18-146 16v208c47-34 96-36 146-16z" fill="#e9dfcd"/>
+    <path d="M226 146v204" stroke="#b8a892" stroke-width="6" stroke-linecap="round"/>
+    <path d="M318 78h36v102l-18-15-18 15z" fill="#e7b87f"/>
+    <g stroke="#a79a86" stroke-width="7" stroke-linecap="round">
+      <path d="M102 182c28-6 52-3 78 10"/>
+      <path d="M102 220c28-6 52-3 78 10"/>
+      <path d="M102 258c28-6 52-3 78 10"/>
+      <path d="M272 192c26-13 50-16 78-10"/>
+      <path d="M272 230c26-13 50-16 78-10"/>
+      <path d="M272 268c26-13 50-16 78-10"/>
+    </g>
+  </g>
+</svg>
