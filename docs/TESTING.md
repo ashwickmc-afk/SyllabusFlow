@@ -21,9 +21,9 @@ npm install
 npm run typecheck        # strict TypeScript across src, tests, e2e and configs
 npm test                 # 10 files, 75 tests via node:test + tsx
 npx playwright install chromium
-npm run e2e              # 21 browser tests against a Vite dev server on port 4174/syllabusflow/
+npm run e2e              # 21 browser tests against a Vite dev server on port 4174/SyllabusFlow/
 npm run build            # typecheck + production build
-npm run test:offline     # requires the build; starts preview on port 4175/syllabusflow/ itself
+npm run test:offline     # requires the build; starts preview on port 4175/SyllabusFlow/ itself
 ```
 
 Playwright can also be run with `npx playwright test`; `npm run e2e` is a convenience alias. Use `npx playwright test e2e/backup.spec.ts` to run one file.

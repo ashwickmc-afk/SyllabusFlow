@@ -55,11 +55,11 @@ npm install
 npm run dev
 ```
 
-Vite serves the development build at `http://127.0.0.1:5173/syllabusflow/`. The development server deliberately does **not** register a service worker.
+Vite serves the development build at `http://127.0.0.1:5173/SyllabusFlow/`. The development server deliberately does **not** register a service worker.
 
 ```bash
 npm run build     # typecheck, then production build into dist/
-npm run preview   # serve dist/ at http://127.0.0.1:4173/syllabusflow/
+npm run preview   # serve dist/ at http://127.0.0.1:4173/SyllabusFlow/
 ```
 
 ## Scripts
@@ -97,10 +97,10 @@ Because the project is deployed as a GitHub Pages **project** site, the app is
 served from a repository subpath:
 
 ```text
-https://<your-github-username>.github.io/syllabusflow/
+https://<your-github-username>.github.io/SyllabusFlow/
 ```
 
-This is why `vite.config.ts` sets `base: '/syllabusflow/'`; every emitted asset,
+This is why `vite.config.ts` sets `base: '/SyllabusFlow/'`; every emitted asset,
 the web manifest and the service worker resolve under that subpath. Hash-based
 routing keeps the document path fixed (`/#/focus`), so refreshes and deep links
 resolve against the same base.

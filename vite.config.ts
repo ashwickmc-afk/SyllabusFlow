@@ -52,7 +52,7 @@ function serviceWorkerPrecache(): Plugin {
 }
 
 export default defineConfig({
-  base: '/syllabusflow/',
+  base: '/SyllabusFlow/',
   plugins: [serviceWorkerPrecache()],
   build: {
     target: 'es2022',

@@ -105,10 +105,10 @@ The module is base-path agnostic and needs no deployment-specific code:
 - Screens build links with `createButtonLink`/anchors using those hash URLs;
   there are no absolute asset paths, `http(s)://` URLs, `fetch` calls or CSS
   `url()` references in this module.
-- Vite's absolute `base: '/syllabusflow/'` (`vite.config.ts:55`) is applied
+- Vite's absolute `base: '/SyllabusFlow/'` (`vite.config.ts:55`) is applied
   consistently across dev/preview/build; the syllabus screens only consume the
   shared components and repositories.
-- The Playwright spec drives the local dev server at `/syllabusflow/`, not the
+- The Playwright spec drives the local dev server at `/SyllabusFlow/`, not the
   root; deployment verification should load the built site at its Pages URL
   and confirm the `#/syllabus` and `#/subjects/:id` flows plus a reload.
 

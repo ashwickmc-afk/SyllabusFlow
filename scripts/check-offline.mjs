@@ -10,7 +10,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { chromium } from '@playwright/test';
 
 const PORT = 4175;
-const BASE_URL = `http://127.0.0.1:${PORT}/syllabusflow`;
+const BASE_URL = `http://127.0.0.1:${PORT}/SyllabusFlow/`;
 const VITE_BIN = fileURLToPath(new URL('../node_modules/vite/bin/vite.js', import.meta.url));
 
 function startPreview() {

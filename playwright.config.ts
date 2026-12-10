@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const PORT = 4174;
-const baseURL = `http://127.0.0.1:${PORT}/syllabusflow`;
+const baseURL = `http://127.0.0.1:${PORT}/SyllabusFlow/`;
 
 export default defineConfig({
   testDir: './e2e',
