@@ -1,0 +1,188 @@
+/* SyllabusFlow design tokens — warm editorial light and dark palettes.
+ * Dark is the product's signature theme; light mirrors the same structure.
+ * Accent pairs were chosen for WCAG AA text contrast on their tinted surfaces.
+ */
+:root {
+  color-scheme: light;
+
+  --font-sans:
+    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia,
+    'Times New Roman', serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --color-bg: #f6f1e7;
+  --color-bg-subtle: #efe7d8;
+  --color-surface: #fffcf6;
+  --color-surface-raised: #fffdf9;
+  --color-sidebar: #efe7d9;
+  --color-text: #241f18;
+  --color-text-muted: #6a6053;
+  --color-text-faint: #786e60;
+  --color-border: #dfd5c4;
+  --color-border-strong: #c6b9a4;
+  --color-overlay: rgb(36 31 24 / 50%);
+
+  --color-primary: #e2ae6f;
+  --color-primary-hover: #edbd82;
+  --color-on-primary: #2b1c0b;
+  --color-primary-soft: #f5e6cd;
+  --color-primary-soft-text: #6e4010;
+
+  --color-accent: #9a5b1b;
+  --color-accent-soft: #f5e6cd;
+  --color-accent-soft-text: #7a4612;
+
+  --color-orange: #9a4e1c;
+  --color-orange-soft: #f7e2d3;
+  --color-orange-soft-text: #7a3c12;
+
+  --color-sage: #4f6e4f;
+  --color-sage-soft: #e6eee2;
+  --color-sage-soft-text: #3d5a3d;
+
+  --color-violet: #6a517f;
+  --color-violet-soft: #eee7f1;
+  --color-violet-soft-text: #55406a;
+
+  --color-success: #3d5a3d;
+  --color-success-soft: #e6eee2;
+  --color-success-soft-text: #3d5a3d;
+
+  --color-warning: #8b5018;
+  --color-warning-soft: #f6e4cc;
+  --color-warning-soft-text: #71400f;
+
+  --color-danger: #9e3b31;
+  --color-danger-hover: #863027;
+  --color-on-danger: #ffffff;
+  --color-danger-soft: #f7e2dd;
+  --color-danger-soft-text: #7e2b23;
+
+  --color-focus: #8a5314;
+  --color-focus-contrast: #ffffff;
+  --color-selection: #f0dcbc;
+  --color-scrim: rgb(28 24 19 / 55%);
+
+  --shadow-xs: 0 1px 2px rgb(48 39 26 / 5%);
+  --shadow-sm: 0 1px 2px rgb(48 39 26 / 6%), 0 8px 22px rgb(48 39 26 / 5%);
+  --shadow-md: 0 2px 4px rgb(48 39 26 / 6%), 0 16px 40px rgb(48 39 26 / 8%);
+  --shadow-lg: 0 8px 24px rgb(48 39 26 / 10%), 0 32px 80px rgb(48 39 26 / 12%);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.4rem;
+  --text-4xl: clamp(2.6rem, 2rem + 2.4vw, 3.9rem);
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --sidebar-width: 16rem;
+  --content-max: 72rem;
+  --measure: 68ch;
+  --tap-target: 2.75rem;
+
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 250ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-distance: 0.4rem;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%236a6053' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #171513;
+  --color-bg-subtle: #12100e;
+  --color-surface: #211e1a;
+  --color-surface-raised: #27241f;
+  --color-sidebar: #13110f;
+  --color-text: #f2ede4;
+  --color-text-muted: #b8af9f;
+  --color-text-faint: #9b9285;
+  --color-border: rgb(244 233 216 / 10%);
+  --color-border-strong: rgb(244 233 216 / 18%);
+  --color-overlay: rgb(0 0 0 / 60%);
+
+  --color-primary: #e7b87f;
+  --color-primary-hover: #f2c994;
+  --color-on-primary: #2a1b0c;
+  --color-primary-soft: rgb(231 184 127 / 14%);
+  --color-primary-soft-text: #f0c995;
+
+  --color-accent: #e7b87f;
+  --color-accent-soft: rgb(231 184 127 / 12%);
+  --color-accent-soft-text: #ebc28d;
+
+  --color-orange: #e49a68;
+  --color-orange-soft: rgb(224 141 91 / 14%);
+  --color-orange-soft-text: #f0b58a;
+
+  --color-sage: #a7c8a8;
+  --color-sage-soft: rgb(157 191 158 / 14%);
+  --color-sage-soft-text: #bfdabf;
+
+  --color-violet: #b9a6d9;
+  --color-violet-soft: rgb(167 143 205 / 14%);
+  --color-violet-soft-text: #cbb9e5;
+
+  --color-success: #a7c8a8;
+  --color-success-soft: rgb(157 191 158 / 14%);
+  --color-success-soft-text: #bfdabf;
+
+  --color-warning: #e49a68;
+  --color-warning-soft: rgb(224 141 91 / 14%);
+  --color-warning-soft-text: #f0b58a;
+
+  --color-danger: #f2a59a;
+  --color-danger-hover: #f8bdb5;
+  --color-on-danger: #34100a;
+  --color-danger-soft: rgb(224 122 107 / 16%);
+  --color-danger-soft-text: #f7b9af;
+
+  --color-focus: #f4d4a5;
+  --color-focus-contrast: #1b1208;
+  --color-selection: rgb(231 184 127 / 26%);
+  --color-scrim: rgb(0 0 0 / 62%);
+
+  --shadow-xs: 0 1px 2px rgb(0 0 0 / 20%);
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 22%), 0 8px 22px rgb(0 0 0 / 16%);
+  --shadow-md: 0 2px 4px rgb(0 0 0 / 24%), 0 16px 40px rgb(0 0 0 / 20%);
+  --shadow-lg: 0 8px 24px rgb(0 0 0 / 28%), 0 32px 80px rgb(0 0 0 / 30%);
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%23b8af9f' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-theme-mode="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#171513" />
+    <meta
+      name="description"
+      content="SyllabusFlow is an offline-first personal study manager for syllabi, planning, revision, flashcards, practice and focus."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>SyllabusFlow</title>
+    <script>
+      // Runs before first paint so the persisted theme is applied without a flash.
+      // Dark is the default identity; system/light remain explicit choices.
+      (function () {
+        try {
+          var stored = localStorage.getItem('syllabusflow.theme');
+          var mode =
+            stored === 'light' || stored === 'dark' || stored === 'system' ? stored : 'dark';
+          var dark =
+            mode === 'dark' ||
+            (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var root = document.documentElement;
+          root.dataset.theme = dark ? 'dark' : 'light';
+          root.dataset.themeMode = mode;
+          root.style.colorScheme = dark ? 'dark' : 'light';
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', dark ? '#171513' : '#f6f1e7');
+        } catch (error) {
+          // Storage can be unavailable in hardened browsers; dark is a safe default.
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-screen" role="status">
+        <span class="boot-screen__mark" aria-hidden="true"></span>
+        <p>Loading SyllabusFlow…</p>
+      </div>
+    </div>
+    <noscript>
+      <p class="noscript-message">
+        SyllabusFlow needs JavaScript to run. It is a local-first app and does not send your data
+        anywhere.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

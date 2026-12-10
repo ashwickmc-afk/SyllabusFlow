@@ -1,0 +1,362 @@
+/* Syllabus manager: exams, subjects, chapters and topics. */
+
+.syllabus-page,
+.subject-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.syllabus-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5) var(--space-8);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.syllabus-summary:empty {
+  display: none;
+}
+
+.syllabus-summary__facts {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.syllabus-summary__count {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  line-height: 1;
+  color: var(--color-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.syllabus-summary__facts p:last-child {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.syllabus-summary__progress {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.syllabus-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  outline: none;
+}
+
+.syllabus-list:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 6px;
+  border-radius: var(--radius-lg);
+}
+
+.exam-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-6) var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}
+
+.exam-block__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.exam-block__heading {
+  min-width: 0;
+}
+
+.exam-block__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.exam-block__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem var(--space-3);
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+}
+
+.exam-block__meta > span + span::before {
+  content: '·';
+  margin-right: var(--space-3);
+  color: var(--color-text-faint);
+}
+
+.exam-block__meta-accent {
+  color: var(--color-primary-soft-text);
+  font-weight: var(--weight-semibold);
+}
+
+.exam-block__meta-muted {
+  color: var(--color-text-faint);
+}
+
+.exam-block__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.exam-block__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.exam-block__empty p {
+  max-width: 62ch;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: var(--space-4);
+}
+
+.subject-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-subtle);
+  transition:
+    border-color var(--duration-base) var(--ease-standard),
+    background-color var(--duration-base) var(--ease-standard);
+}
+
+.subject-card:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-raised);
+}
+
+.subject-card__header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.subject-card__mark {
+  width: 0.65rem;
+  height: 2.4rem;
+  flex: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+}
+
+.subject-card__title {
+  min-width: 0;
+  flex: 1;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-snug);
+  overflow-wrap: anywhere;
+}
+
+.subject-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.subject-card__link:hover {
+  color: var(--color-primary-soft-text);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.subject-card__description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+.subject-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+}
+
+.subject-card__due {
+  margin-left: auto;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-orange-soft);
+  color: var(--color-orange-soft-text);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+}
+
+.subject-card__actions {
+  display: flex;
+  gap: var(--space-1);
+  margin-top: auto;
+  padding-top: var(--space-1);
+  border-top: 1px solid var(--color-border);
+}
+
+.subject-card__actions .button {
+  min-height: var(--tap-target);
+  padding-inline: var(--space-3);
+  font-size: var(--text-xs);
+}
+
+/* Chapter and topic controls --------------------------------------------- */
+
+.subject-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.chapter__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  flex: none;
+}
+
+.chapter__actions .button,
+.topic-row__actions .button {
+  min-height: var(--tap-target);
+  padding-inline: var(--space-3);
+  font-size: var(--text-xs);
+}
+
+.topic-row {
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.topic-row__main {
+  flex: 1;
+}
+
+.topic-row__side {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: none;
+}
+
+.topic-row__actions {
+  display: flex;
+  gap: 0;
+}
+
+.chapter__empty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+/* Form stack and delete summary ----------------------------------------- */
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.form-dialog__error {
+  margin: 0;
+}
+
+.delete-impact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem var(--space-4);
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+  color: inherit;
+  font-size: var(--text-sm);
+}
+
+.delete-impact li::before {
+  content: '·';
+  margin-right: 0.45rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 52rem) {
+  .subject-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exam-block {
+    padding: var(--space-4) var(--space-4) var(--space-5);
+  }
+
+  .exam-block__actions {
+    width: 100%;
+  }
+}
+
+@media (max-width: 36rem) {
+  .subject-card__due {
+    margin-left: 0;
+  }
+
+  .topic-row {
+    flex-wrap: wrap;
+  }
+
+  .topic-row__side {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* The index + heading row and the action row stack instead of competing
+     for one line, which previously pushed the page wider than the viewport. */
+  .chapter__header {
+    flex-wrap: wrap;
+  }
+
+  .chapter__actions {
+    width: 100%;
+  }
+}
