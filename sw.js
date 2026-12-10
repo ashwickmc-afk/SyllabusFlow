@@ -3,7 +3,7 @@
  */
 'use strict';
 
-const CACHE_VERSION = '0.1.0-1796890784808';
+const CACHE_VERSION = '0.1.0-1796892996818';
 const CACHE_PREFIX = 'syllabusflow-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const PRECACHE_URLS = ["./","./index.html","./manifest.webmanifest","./favicon.svg","./icons/icon-192.svg","./icons/icon-512.svg","./icons/icon-maskable-192.svg","./icons/icon-maskable-512.svg","./assets/index-BmCQWp8o.js","./assets/style-B_LViaGe.css"];
