@@ -17,7 +17,7 @@
     "@capacitor/cli": "^8.6.3",
     "@capacitor/core": "^9.1.1",
     "@playwright/test": "^1.53.0",
-    "@types/node": "^22.15.0",
+    "@types/node": "^26.6.11",
     "fake-indexeddb": "^6.0.1",
     "tsx": "^4.20.0",
     "typescript": "^5.8.3",
