@@ -3,10 +3,10 @@
  */
 'use strict';
 
-const CACHE_VERSION = '0.1.0-1797061556372';
+const CACHE_VERSION = '0.1.0-1797062821076';
 const CACHE_PREFIX = 'syllabusflow-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
-const PRECACHE_URLS = ["./","./index.html","./manifest.webmanifest","./favicon.svg","./icons/icon-192.svg","./icons/icon-512.svg","./icons/icon-maskable-192.svg","./icons/icon-maskable-512.svg","./assets/index-BmCQWp8o.js","./assets/style-B_LViaGe.css"];
+const PRECACHE_URLS = ["./","./index.html","./manifest.webmanifest","./favicon.svg","./icons/icon-192.svg","./icons/icon-512.svg","./icons/icon-maskable-192.svg","./icons/icon-maskable-512.svg","./assets/index-DmOPXig5.js","./assets/style-BEdOHISv.css"];
 const NAVIGATION_FALLBACK = './index.html';
 
 self.addEventListener('install', (event) => {
