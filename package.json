@@ -16,14 +16,14 @@
   "devDependencies": {
     "@capacitor/cli": "^8.6.3",
     "@capacitor/core": "^9.1.1",
-    "@playwright/test": "^1.53.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^22.15.0",
     "fake-indexeddb": "^6.0.1",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.8.3",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "dependencies": {
-    "@capacitor/android": "^9.1.1"
+    "@capacitor/android": "^9.2.0"
   }
 }
